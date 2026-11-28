@@ -38,3 +38,22 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+
+## Featured Projects
+
+### BARBERO
+A mobile application concept for connecting customers with local barbers and managing booking requests.
+
+**Tech:** React Native, Expo, Node.js, Express, PostgreSQL
+
+[View Repository](https://github.com/Ouhfi/Barbero-AI-Assistant-MVP-)
+
+---
+
+### TemTem
+A QR-based queue management application designed to help businesses manage waiting customers.
+
+**Tech:** React, TypeScript, Vite
+
+[View GitHub Profile](https://github.com/Ouhfi)
+
